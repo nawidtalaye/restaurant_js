@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afghan Talaye Restuarant</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- Main Section -->
+    <div id="main-container">
+
+      <!-- Header Section  -->
+      <div id="header">
+        <div id="admin-section">
+          <h3 id="logout">Logout</h3>
+          <img id="login" src="assets/images/login.png" alt="Login" title="Login">
+        </div>
+        <h1>Afghan <span id="talaye">Talaye</span></h1>
+        <img src="assets/icons/icons8-order-50.png" id="order-btn" />
+      </div>
+
+      <!-- Foods Section -->
+      <div id="foods-container">
+
+        <!-- Search Section -->
+        <div id="search-container">
+          <input type="search" name="search" placeholder="Search Foods..." id="search-input" title="Search Foods">
+        </div>
+
+        <!-- Foods Cards -->
+        <div id="foods-cards">
+        </div>
+      </div>
+
+      <div id="admin-container">
+        <h1>Orders</h1>
+        <table id="admin-table">
+        </table>
+    </div>
+
+      <!-- Insert Section -->
+       <div id="insert-container">
+        <h1>Insert New Food</h1>
+        <input type="text" name="name" class="insert-inputs" id="food-name" placeholder="Food Name" title="Enter Food Name" />
+        <input type="number" name="number" class="insert-inputs" id="food-price" placeholder="Food Price" title="Enter Food Price" />
+        <input type="text" name="image" class="insert-inputs" id="food-image" placeholder="url(./...)" title="Enter Food Image URL" />
+        <div id="insert-btn-container">
+            <button id="reset-food-btn">Reset</button>
+            <button id="insert-food-btn">Insert</button>
+        </div>
+    </div>
+
+
+      <!-- Contacts Section -->
+       <div id="send-information">
+
+        <!-- Text Section -->
+        <div id="text-container">
+          <h1>Contacts</h1>
+          <input type="text" name="name" class="inputs" id="name-input" placeholder="Name" title="Enter Your Name">
+          <input type="email" name="email" class="inputs" id="email-input" placeholder="Email" title="Enter Your Email">
+          <textarea id="textarea" placeholder="Text..."></textarea>
+          <div id="btn-container">
+            <button id="send">Send</button>
+            <button id="reset">Reset</button>
+          </div>
+        </div>
+
+        <!-- About Section -->
+         <div id="about-container">
+          <h3 id="email-head" class="h3">📧 nawidtalaye5@gmail.com</h3>
+          <h3 class="h3">📞 +93796967600</h3>
+          <div id="icon-container">
+            <a href="https://www.facebook.com">
+              <img src="assets/icons/icons8-facebook-50.png" alt="Facebook" title="Facebook" class="icons">
+            </a>
+            <a href="https://www.instagram.com">
+              <img src="assets/icons/icons8-instagram-50.png" alt="Instagram" title="Instagram" class="icons">
+            </a>
+            <a href="https://www.telegram.org">
+              <img src="assets/icons/icons8-telegram-50.png" alt="Telegram" title="Telegram" class="icons">
+            </a>
+            <a href="https://www.whatsapp.com">
+              <img src="assets/icons/icons8-whatsapp-50.png" alt="Watsapp" title="Watsapp" class="icons">
+            </a>
+          </div>
+         </div>
+       </div>
+
+       <!-- Footer -->
+        <div id="footer">
+          © 2025 Nawid Talaye.All Right Deserved.
+        </div>
+    </div>
+    <div id="login-section">
+        <div id="login-form">
+            <h1>Login</h1>
+            <input type="text" name="username" placeholder="Username" title="Enter Your Username" id="username-input">
+            <input type="password" name="password" placeholder="Password" title="Enter Your Password" id="password-input">
+            <p id="alarm">Wrong Username or Password❗</p>
+            <button id="login-btn">Login</button>
+            <p id="back">⬅</p>
+        </div>
+    </div>
+    <div id="user-choice">
+        <p>Are you sure you want to logout?</p>
+        <button id="ok-btn">Ok</button>
+        <button id="cancel-btn">Cancel</button>
+    </div>
+    <div id="order-container">
+        <h1>Your Order</h1>
+        <table id="order-table">
+        </table>
+        <p id="close-order-container">❌</p>
+        <h1 id="person-name"></h1>
+        <h2 id="focus"></h2>
+        <h3 id="thank"></h3>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
